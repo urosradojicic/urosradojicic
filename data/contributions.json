@@ -2,17 +2,17 @@
   "user": "urosradojicic",
   "range": {
     "from": "2025-12-28",
-    "to": "2026-12-31"
+    "to": "2027-01-01"
   },
-  "total": 606,
-  "stated_total": 606,
-  "active_days": 187,
+  "total": 607,
+  "stated_total": 607,
+  "active_days": 188,
   "best_day": {
     "date": "2026-04-11",
     "count": 20
   },
-  "current_streak": 154,
-  "longest_streak": 154,
+  "current_streak": 155,
+  "longest_streak": 155,
   "days": [
     {
       "date": "2025-12-28",
@@ -1856,6 +1856,11 @@
     },
     {
       "date": "2026-12-31",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2027-01-01",
       "count": 0,
       "level": 0
     }
